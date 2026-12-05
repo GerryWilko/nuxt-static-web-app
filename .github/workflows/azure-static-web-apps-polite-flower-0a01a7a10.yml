@@ -33,7 +33,7 @@ jobs:
           skip_api_build: true
           api_location: ".output/server"
       - name: 🪜 upload build
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: build
           path: |
